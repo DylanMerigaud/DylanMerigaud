@@ -1,6 +1,6 @@
 ### Hi, I'm Dylan
 
-Full-stack engineer, 9 years in startups. These days I mostly build AI features into real products.
+Full-stack engineer, 9 years in startups. These days I mostly build AI features into real products and contribute to cool OSS projects.
 
 Before: Pivot (procurement fintech, PO approvals and the NetSuite integration), then Neige, an AI agent platform I built alone.
 
