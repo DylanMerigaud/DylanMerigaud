@@ -1,4 +1,4 @@
-### Hi, I'm Dylan
+### Dylan Merigaud
 
 Full-stack engineer, 9 years in startups. These days I mostly build AI features into real products and contribute to cool OSS projects.
 
