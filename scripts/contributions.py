@@ -27,9 +27,11 @@ def main():
             break
         page += 1
     lines = [
-        f"- [{r}](https://github.com/{r}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged)"
-        + (f" ({n} merged)" if n > 1 else "")
-        for r, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0].lower()))
+        " · ".join(
+            f"[{r.split('/')[1]}](https://github.com/{r}/pulls?q=is%3Apr+author%3A{USER}+is%3Amerged)"
+            + (f" {n}" if n > 1 else "")
+            for r, n in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0].lower()))
+        )
     ]
     readme = open("README.md").read()
     body = f"{START}\n" + "\n".join(lines) + f"\n{END}"
